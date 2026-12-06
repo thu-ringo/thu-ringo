@@ -23,7 +23,20 @@ This profile highlights selected projects first, with weekly exercises collected
 
 ### Selected projects
 
-#### 01 / Petshop · Team e-commerce project
+#### 01 / EcoBook · Team online bookstore project
+
+An online bookstore developed as a team project, with contributions across backend, frontend, and testing.
+
+**Role: Development & Testing Contributor** · Java · Spring Boot · React · TypeScript · MariaDB
+
+- Implemented user activity tracking and an admin analytics dashboard.
+- Added book reviews, star ratings, admin moderation, and featured-book ranking.
+- Connected chatbot messages and recommendation clicks to activity tracking.
+- Added backend API and frontend tests for input validation, access permissions, review workflows, and error handling.
+
+[Explore the project →](https://github.com/NhatHao1003/book-store) &nbsp; [My commits](https://github.com/NhatHao1003/book-store/commits/main/?author=thu-ringo)
+
+#### 02 / Petshop · Team e-commerce project
 
 A pet-shop website developed as a team project for the Software Architecture course.
 
@@ -34,7 +47,7 @@ A pet-shop website developed as a team project for the Software Architecture cou
 
 [Explore the frontend branch →](https://github.com/minhhoanghtm/Petshop-website/tree/front-end) &nbsp; [My commits](https://github.com/minhhoanghtm/Petshop-website/commits/front-end/?author=thu-ringo)
 
-#### 02 / Ginkgo · Personal health tracking
+#### 03 / Ginkgo · Personal health tracking
 
 A mobile course project for recording health metrics, viewing trends, and scheduling medication reminders.
 
@@ -46,7 +59,7 @@ A mobile course project for recording health metrics, viewing trends, and schedu
 
 [Explore the project →](https://github.com/thu-ringo/GinkgoHealthyApp) &nbsp; [Setup guide](https://github.com/thu-ringo/GinkgoHealthyApp/blob/main/HUONG_DAN_CHAY.md)
 
-#### 03 / Movie Explorer · Movie discovery interface
+#### 04 / Movie Explorer · Movie discovery interface
 
 A React web project for browsing trending and top-rated movies, searching titles, and opening trailers.
 
