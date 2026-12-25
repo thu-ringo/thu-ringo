@@ -86,3 +86,8 @@ Technologies used across the projects and exercises in my repositories:
 Weekly exercises cover React fundamentals, mobile development, and software architecture. They are grouped in a separate index to keep the featured work easy to browse.
 
 [Browse the coursework index →](./LEARNING.md)
+
+
+### Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/hu%E1%BB%B3nh-minh-th%C6%B0-320266309/) · [YouTube](https://www.youtube.com/@wain_1104) · [TikTok](https://tiktok.com/@ringo_114)
