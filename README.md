@@ -1,32 +1,14 @@
 <p align="center"><img src="./assets/banner.svg" alt="Huỳnh Minh Thư, Software Engineering student" width="100%" /></p>
 
-<p align="center">
-  <b>Web · Mobile · Testing · Learning by building</b><br />
-  Industrial University of Ho Chi Minh City · Vietnam
-</p>
+### 🌸 Hello, I'm Thư
 
-<p align="center">
-  <a href="#-selected-projects">Selected projects</a> &nbsp;🌸&nbsp;
-  <a href="#-technologies">Technologies</a> &nbsp;🌸&nbsp;
-  <a href="#-coursework">Coursework</a> &nbsp;🌸&nbsp;
-  <a href="#-connect-with-me">Contact</a>
-</p>
+Software Engineering student at Industrial University of Ho Chi Minh City. I build web and mobile applications, and I enjoy understanding user flows, writing test cases and checking APIs.
 
 <p align="center"><img src="./assets/divider.svg" alt="" width="80%" /></p>
 
-## 🌸 Hello, I'm Thư
+## Featured projects
 
-I'm a Software Engineering student who builds web and mobile applications, from screens to APIs and data.
-
-- 🌷 **Building:** story publishing, online bookstore and health tracking applications
-- 🧪 **Testing:** test cases, API checks with Postman, backend and frontend tests
-- 🌱 **Growing in:** requirements clarification, process modelling and testing support
-
-<p align="center"><img src="./assets/divider.svg" alt="" width="80%" /></p>
-
-## 🌸 Selected projects
-
-### WainStory (Mộng Thư Các) · Story reading & publishing platform
+### 🌸 WainStory (Mộng Thư Các) · Story reading & publishing platform
 
 **Individual project** · Java · Spring Boot · Next.js · TypeScript · PostgreSQL
 
@@ -37,7 +19,7 @@ I'm a Software Engineering student who builds web and mobile applications, from 
 
 <p><img src="https://raw.githubusercontent.com/thu-ringo/MongThuCac_wainstory/HEAD/docs/screenshots/home.png" alt="WainStory home page" width="49%" /> <img src="https://raw.githubusercontent.com/thu-ringo/MongThuCac_wainstory/HEAD/docs/screenshots/studio.png" alt="WainStory author studio" width="49%" /></p>
 
-### EcoBook · Team online bookstore project
+### 🌸 EcoBook · Team online bookstore project
 
 An online bookstore developed as a team project, with contributions across backend, frontend, and testing.
 
@@ -50,9 +32,7 @@ An online bookstore developed as a team project, with contributions across backe
 
 [Explore the project →](https://github.com/NhatHao1003/book-store) &nbsp; [My commits](https://github.com/NhatHao1003/book-store/commits/main/?author=thu-ringo)
 
-### Ginkgo · Personal health tracking
-
-**Role: Team Leader, Development**
+### 🌸 Ginkgo · Personal health tracking
 
 A mobile course project for recording health metrics, viewing trends, and scheduling medication reminders.
 
@@ -91,40 +71,26 @@ A React web project for browsing trending and top-rated movies, searching titles
 
 </details>
 
-C# and Unity are among my other explorations.
-
 <p align="center"><img src="./assets/divider.svg" alt="" width="80%" /></p>
 
-## 🌸 Technologies
+### Technologies
 
-**Web**<br />
-<img src="https://img.shields.io/badge/JavaScript-d9557f?style=for-the-badge" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-d9557f?style=for-the-badge" alt="TypeScript" /> <img src="https://img.shields.io/badge/React-d9557f?style=for-the-badge" alt="React" /> <img src="https://img.shields.io/badge/Next.js-d9557f?style=for-the-badge" alt="Next.js" /> <img src="https://img.shields.io/badge/Tailwind%20CSS-d9557f?style=for-the-badge" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Vite-d9557f?style=for-the-badge" alt="Vite" />
+Technologies used across the projects and exercises in my repositories:
 
-**Mobile**<br />
-<img src="https://img.shields.io/badge/React%20Native-e07a9a?style=for-the-badge" alt="React Native" /> <img src="https://img.shields.io/badge/Expo-e07a9a?style=for-the-badge" alt="Expo" />
+| Area | Technologies |
+| :--- | :--- |
+| Web | JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite |
+| Mobile | TypeScript, React Native, Expo |
+| Backend & data | NestJS, Java, Spring Boot, MariaDB, PostgreSQL |
+| Other explorations | C#, Unity |
 
-**Backend and data**<br />
-<img src="https://img.shields.io/badge/Java-a9476b?style=for-the-badge" alt="Java" /> <img src="https://img.shields.io/badge/Spring%20Boot-a9476b?style=for-the-badge" alt="Spring Boot" /> <img src="https://img.shields.io/badge/NestJS-a9476b?style=for-the-badge" alt="NestJS" /> <img src="https://img.shields.io/badge/MariaDB-a9476b?style=for-the-badge" alt="MariaDB" /> <img src="https://img.shields.io/badge/PostgreSQL-a9476b?style=for-the-badge" alt="PostgreSQL" />
+### Coursework
 
-**Testing and tools**<br />
-<img src="https://img.shields.io/badge/Postman-8a2f50?style=for-the-badge" alt="Postman" /> <img src="https://img.shields.io/badge/Git-8a2f50?style=for-the-badge" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-8a2f50?style=for-the-badge" alt="GitHub" />
-
-<p align="center"><img src="./assets/divider.svg" alt="" width="80%" /></p>
-
-## 🌸 Coursework
-
-Weekly exercises in React, mobile development and software architecture.
+Weekly exercises cover React fundamentals, mobile development, and software architecture. They are grouped in a separate index to keep the featured work easy to browse.
 
 [Browse the coursework index →](./LEARNING.md)
 
-<p align="center"><img src="./assets/divider.svg" alt="" width="80%" /></p>
 
-## 🌸 Connect with me
+### Connect with me
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/hu%E1%BB%B3nh-minh-th%C6%B0-320266309/"><img src="https://img.shields.io/badge/LinkedIn-a9476b?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://www.youtube.com/@wain_1104"><img src="https://img.shields.io/badge/YouTube-d9557f?style=for-the-badge" alt="YouTube" /></a>
-  <a href="https://tiktok.com/@ringo_114"><img src="https://img.shields.io/badge/TikTok-e07a9a?style=for-the-badge" alt="TikTok" /></a>
-</p>
-
-<p align="center"><i>Thanks for stopping by 🌸</i></p>
+[LinkedIn](https://www.linkedin.com/in/hu%E1%BB%B3nh-minh-th%C6%B0-320266309/) · [YouTube](https://www.youtube.com/@wain_1104) · [TikTok](https://tiktok.com/@ringo_114)
